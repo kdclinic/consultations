@@ -1,6 +1,6 @@
-# G.One Care Hospitals
+# K D Clinic
 
-Static website for Dr. Imran, MBBS.
+Static website for Dr. Sachin Sharma, MBBS, MD, Dip. Psychiatry, FNR.
 
 ## Run locally
 

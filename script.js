@@ -74,7 +74,7 @@
     }
 
     const lines = [
-      "Hello G.One Care Hospitals,",
+      "Hello K D Clinic,",
       `I would like to request: ${consultation.value}.`,
       `Name: ${fullName.value.trim()}`,
       `Mobile: ${mobile.value.trim()}`,
