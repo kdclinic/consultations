@@ -1,0 +1,6 @@
+{
+    "debug.onTaskErrors": "debugAnyway",
+    "chat.editor.preferCopilotHarness": true,
+    "chat.defaultToCopilotHarness": true,
+    "chat.agent.maxRequests": 9999
+}
