@@ -68,6 +68,14 @@ h1, h2, h3 { color: var(--text); letter-spacing: -0.03em; }
 .status.success { background: #e8f7ed; color: #24835a; }
 .status.neutral { background: #eef4f4; color: var(--muted); }
 
+.doctor-profile { border-top: 1px solid var(--border); }
+.profile-intro { max-width: 70ch; color: var(--muted); }
+.profile-card { width: min(920px, 100%); margin: 0 auto; padding: 26px; border: 1px solid var(--border); border-radius: 14px; background: #fff; color: var(--text); box-shadow: 0 6px 18px rgba(24,50,58,0.05); }
+.profile-card h3 { color: var(--text); font-size: 1.2rem; }
+.profile-card ul { margin: 0; padding-left: 1.2rem; color: #52666c; }
+.profile-card li + li { margin-top: 10px; }
+.profile-card strong { color: var(--text); }
+
 .about-section { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; border-top: 1px solid var(--border); }
 .about-copy p:not(.eyebrow) { color: var(--muted); }
 .info-pills { display: flex; flex-wrap: wrap; gap: 8px; }

@@ -1,6 +1,6 @@
 # K D Clinic
 
-Static website for Dr. Sachin Sharma, MBBS, MD, Dip. Psychiatry, FNR.
+Static website for Dr. Sachin Sharma, MBBS, with postgraduate MD Pharmacology training in progress.
 
 ## Run locally
 
