@@ -93,12 +93,16 @@ h1, h2, h3 { color: var(--text); letter-spacing: -0.03em; }
 .clinic-card p { margin: 5px 0 0; color: var(--muted); }
 
 .fees-section { background: #eaf5f3; border-block: 1px solid var(--border); }
-.fees-grid { display: grid; grid-template-columns: 1.15fr 0.9fr 0.9fr 0.9fr; gap: 28px; align-items: start; padding-block: 64px; }
+.fees-grid { display: grid; grid-template-columns: 1.15fr 1.15fr 0.9fr; gap: 28px; align-items: start; padding-block: 64px; }
 .fees-grid article { margin: 0; padding: 24px; border: 1px solid var(--border); border-radius: 12px; background: #fff; color: var(--text); box-shadow: 0 6px 18px rgba(24,50,58,0.06); }
 .fees-grid article h3 { color: var(--text); font-size: 1.08rem; }
 .fees-grid article p { color: #52666c; }
-.payment-card img { width: 160px; height: 160px; display: block; margin: 12px auto 8px; border-radius: 8px; background: white; object-fit: contain; }
-.payment-card p { text-align: center; font-size: 0.78rem; }
+.fee-payment-card .consultation-price p { margin: 0; color: var(--text); font-size: 1.35rem; font-weight: 800; }
+.fee-payment-card .consultation-price p span { font-size: 0.85rem; font-weight: 500; }
+.fee-payment-card .upi-payment { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--border); text-align: center; }
+.fee-payment-card .upi-payment h3 { text-align: left; }
+.fee-payment-card .upi-payment img { width: 160px; height: 160px; display: block; margin: 12px auto 8px; border-radius: 8px; background: white; object-fit: contain; }
+.fee-payment-card .upi-payment p { margin: 0; color: #52666c; font-size: 0.78rem; }
 
 .site-footer { background: #123d49; color: #dce8e7; }
 .site-footer .container { display: grid; grid-template-columns: 1fr 1fr auto; gap: 30px; align-items: end; padding-block: 36px; }
