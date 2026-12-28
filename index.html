@@ -22,7 +22,7 @@
           <li><a href="#services">Services</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#fees">Fees</a></li>
-          <li><a class="nav-appointment" href="appointment.html">Appointment</a></li>
+          <li><a class="nav-appointment" href="#appointment">Appointment</a></li>
         </ul>
       </nav>
     </header>
@@ -35,7 +35,7 @@
             <h1>Because every life matters.</h1>
             <p class="hero-lead">Thoughtful general medical care for you and your family, with clear guidance from Dr. Imran, MBBS.</p>
             <div class="hero-actions">
-              <a class="primary-button" href="appointment.html">Book your appointment <span aria-hidden="true">→</span></a>
+              <a class="primary-button" href="#appointment">Book your appointment <span aria-hidden="true">→</span></a>
               <a class="secondary-button" href="#services">Explore services</a>
               <a class="secondary-button" href="tel:+919634018094">Call 96340 18094</a>
             </div>
@@ -101,6 +101,64 @@
         </aside>
       </section>
 
+      <section class="appointment-main" id="appointment">
+        <div class="container appointment-layout">
+          <div class="appointment-intro">
+            <p class="eyebrow"><span></span> Appointment request</p>
+            <h2>Tell us what you need.</h2>
+            <p>Enter your preference below. You can review a prepared message and then choose whether to open WhatsApp.</p>
+            <div class="appointment-notice">
+              <strong>Before you continue</strong>
+              <p>Appointment confirmation and fee guidance are provided by the clinic by WhatsApp. This form does not book or confirm a visit.</p>
+              <p class="direct-contact">Need help? <a href="tel:+919634018094">Call 96340 18094</a></p>
+            </div>
+          </div>
+
+          <form id="appointment-form" novalidate>
+            <h2>Visitor details</h2>
+            <label for="full-name">Full name
+              <input id="full-name" name="fullName" type="text" autocomplete="name" required minlength="2" aria-describedby="name-error">
+              <small id="name-error" class="field-error" aria-live="polite"></small>
+            </label>
+
+            <label for="mobile">Mobile number
+              <input id="mobile" name="mobile" type="tel" autocomplete="tel" inputmode="numeric" required minlength="10" maxlength="15" aria-describedby="mobile-error">
+              <small id="mobile-error" class="field-error" aria-live="polite"></small>
+            </label>
+
+            <label for="consultation">Consultation type
+              <select id="consultation" name="consultation" required aria-describedby="consultation-error">
+                <option value="">Choose a consultation</option>
+                <option>General consultation</option>
+                <option>Follow-up consultation</option>
+              </select>
+              <small id="consultation-error" class="field-error" aria-live="polite"></small>
+            </label>
+
+            <label for="date-preference">Date preference
+              <input id="date-preference" name="date" type="date" required aria-describedby="date-error">
+              <small id="date-error" class="field-error" aria-live="polite"></small>
+            </label>
+
+            <label class="consent-row" for="whatsapp-consent">
+              <input id="whatsapp-consent" name="consent" type="checkbox" required aria-describedby="consent-error">
+              <span>I consent to preparing this appointment request for WhatsApp.</span>
+            </label>
+            <small id="consent-error" class="field-error" aria-live="polite"></small>
+
+            <button class="primary-button" type="submit">Prepare WhatsApp request <span aria-hidden="true">→</span></button>
+          </form>
+
+          <aside id="request-preview" class="request-preview" hidden>
+            <p class="eyebrow"><span></span> Ready to review</p>
+            <h2>Your prepared request</h2>
+            <pre id="request-message"></pre>
+            <a id="whatsapp-link" class="primary-button" href="#" target="_blank" rel="noopener">Open WhatsApp</a>
+            <button id="edit-request" class="secondary-button" type="button">Edit details</button>
+          </aside>
+        </div>
+      </section>
+
       <section class="fees-section" id="fees">
         <div class="container fees-grid">
           <div>
@@ -127,7 +185,7 @@
     <footer class="site-footer">
       <div class="container">
         <p><strong>G.One Care Hospitals</strong><br>Dr. Imran, MBBS · Islamnagar<br><a href="tel:+919634018094">96340 18094</a></p>
-        <p><a href="appointment.html">Request an appointment</a><br><a href="#fees">Privacy & safety</a></p>
+        <p><a href="#appointment">Request an appointment</a><br><a href="#fees">Privacy & safety</a></p>
         <p class="copyright">© <span id="year"></span> G.One Care Hospitals</p>
       </div>
     </footer>
